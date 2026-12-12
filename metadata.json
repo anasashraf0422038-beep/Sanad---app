@@ -1,0 +1,6 @@
+{
+  "name": "سند | SANAD",
+  "description": "تطبيق سند للخدمات المالية الذكية: الدفع الإلكتروني، الادخار، ونقاط الأمان للتأمين الصحي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
